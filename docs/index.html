@@ -1,435 +1,244 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Thiago Dev | Portfólio Fatec</title>
-    <!-- Única dependência externa permitida: Tipografia -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <!-- Header com Menu Dropdown -->
-    <header class="header">
-      <div class="container header-content">
-        <a href="#" class="logo"
-          >Thiago <span class="highlight">Dev Junior</span></a
-        >
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfólio de Thiago Souza Santos, aluno de Desenvolvimento de Software Multiplataforma na Fatec Jacareí.">
+<title>Thiago Souza Santos | Portfólio Fatec</title>
+<!--
+  ANTES DE ENTREGAR: procure por "thiagosantos-17" (links do GitHub) e "SEU_" (contatos) e troque.
+  O link da ABP do 2º semestre fica no card marcado "ABP 2DSM" (procure por LINK_ABP_2DSM).
+  Nenhuma fonte ou biblioteca externa é carregada (sem CDN, sem Google Fonts).
+-->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-        <div class="menu-wrapper">
-          <button class="hamburger" aria-label="Abrir Menu">
-            <span></span><span></span><span></span>
-          </button>
+<header class="header">
+  <div class="wrap header-content">
+    <a class="logo" href="#home">Thiago Souza Santos</a>
+    <div class="menu-wrapper">
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="nav-menu" aria-label="Principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#jornada">Jornada</a>
+        <a href="#conhecimentos">Conhecimentos</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato" class="btn-contato-nav">Contato</a>
+      </nav>
+    </div>
+  </div>
+</header>
 
-          <nav class="nav-menu">
-            <a href="#home">Home</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#jornada">Jornada</a>
-            <a href="#conhecimentos">Conhecimentos</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#contato" class="btn-contato-nav open-modal">Contato</a>
-          </nav>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <!-- Hero Section -->
-      <section id="home" class="hero">
-        <div class="container hero-content">
-          <h1>
-            Desenvolvendo <span class="highlight">experiências</span> digitais.
-          </h1>
-          <p>
-            Desenvolvedor Multiplataforma focado em código limpo, interfaces
-            modernas e performance.
-          </p>
-          <div class="hero-buttons">
-            <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
-            <a href="#contato" class="btn btn-outline open-modal"
-              >Vamos Conversar</a
-            >
-          </div>
-        </div>
-      </section>
-
-      <!-- Sobre Mim -->
-      <section id="sobre" class="section">
-        <div class="container about-container">
-          <div class="about-img">
-            <img src="assets/foto_pessoal.jpg" alt="Minha Foto" />
-          </div>
-          <div class="about-text">
-            <h2>Sobre <span class="highlight">Mim</span></h2>
-            <p>
-              Olá! Sou um desenvolvedor apaixonado por tecnologia e design
-              funcional. Minha jornada na programação começou com o desejo de
-              criar soluções que facilitem a vida das pessoas através da web.
-            </p>
-            <p>
-              Tenho foco em criar interfaces responsivas e intuitivas, sempre
-              buscando aprender as melhores práticas do mercado e novas
-              tecnologias.
-            </p>
-            <div class="stats">
-              <h3>2+ anos</h3>
-              <span>Estudos Constantes</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Jornada Estudantil (Timeline) -->
-      <section id="jornada" class="section">
-        <div class="container">
-          <h2 class="section-title">
-            Minha <span class="highlight">Jornada</span> Estudantil
-          </h2>
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-date">Jul 2024 - Dez 2025</div>
-              <h3>Etec</h3>
-              <p>Técnico Em Desenvolvimento De Sistemas</p>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-date">Fev 2026 (2º Semestre)</div>
-              <h3>Fatec (Cursando)</h3>
-              <p>Tecnólogo Em Desenvolvimento De Software Multiplataforma</p>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-date">Atualmente</div>
-              <h3>Cursos extras</h3>
-              <p>Git (Cursa), Cibersegurança (Cisco Network Academy) e Tráfego Pago (Udemy e Sebrae)</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Conhecimentos (Sem Bibliotecas Externas) -->
-      <section id="conhecimentos" class="section">
-        <div class="container">
-          <h2 class="section-title">Conhecimentos</h2>
-          <div class="skills-grid">
-            <div class="skill-card">
-              <h3>
-                <svg
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                >
-                  <polyline points="16 18 22 12 16 6"></polyline>
-                  <polyline points="8 6 2 12 8 18"></polyline>
-                </svg>
-                Front-end
-              </h3>
-              <ul>
-                <li><span class="icon-box">•</span> HTML5</li>
-                <li><span class="icon-box">•</span> CSS3</li>
-                <li><span class="icon-box">•</span> JavaScript</li>
-                <li><span class="icon-box">•</span> React.js</li>
-              </ul>
-            </div>
-            <div class="skill-card">
-              <h3>
-                <svg
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                >
-                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
-                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
-                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
-                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
-                </svg>
-                Back-end
-              </h3>
-              <ul>
-                <li><span class="icon-box">•</span> JavaScript</li>
-                <li><span class="icon-box">•</span> Node.js</li>
-                <li><span class="icon-box">•</span> Python</li>
-                <li><span class="icon-box">•</span> PHP</li>
-                <li><span class="icon-box">•</span> MySQL, MariaDB e PostgreSQL</li>
-                <li><span class="icon-box">•</span> NoSQL / MongoDB</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Projetos (Com Filtros e Imagens) -->
-      <section id="projetos" class="section">
-        <div class="container">
-          <h2 class="section-title">Meus Projetos</h2>
-
-          <div class="filter-buttons">
-            <button class="filter-btn active" data-filter="all">Todos</button>
-            <button class="filter-btn" data-filter="academico">
-              Acadêmicos
-            </button>
-            <button class="filter-btn" data-filter="profissional">
-              Profissionais
-            </button>
-            <button class="filter-btn" data-filter="pessoal">Pessoais</button>
-          </div>
-
-          <div class="projects-grid">
-            <!-- Projeto Acadêmico -->
-            <article class="project-card" data-category="academico">
-              <div class="project-img">
-                <img
-                  src="assets/lotus.png"
-                  alt="Sistema de Gestão"
-                />
-              </div>
-              <div class="project-info">
-                <h3>Lotus</h3>
-                <p>
-                  Sistema completo de gestão de acervos literários desenvolvido
-                  na Etec.
-                </p>
-                <div class="tech-tags">
-                  <span>React.js</span><span>JavaScript</span><span>SQL</span>
-                </div>
-                <a href="https://bibliotecalotus.vercel.app/" class="btn-link">Visualizar Projeto</a>
-              </div>
-            </article>
-
-
-             <article class="project-card" data-category="academico">
-              <div class="project-img">
-                <img
-                  src="assets/scrum_dungeon.png"
-                  alt="Sistema de Gestão"
-                />
-              </div>
-              <div class="project-info">
-                <h3>Scrum Dungeon</h3>
-                <p>
-                  Jogo educativo em formato MVP desenvolvido para ensinar os conceitos e práticas da metodologia Scrum.
-                </p>
-                <div class="tech-tags">
-                  <span>React.js</span><span>JavaScript</span><span>SQL</span>
-                </div>
-                <a href="https://scrum-dungeon.onrender.com/" class="btn-link">Visualizar Projeto</a>
-              </div>
-            </article>
-
-            <!-- Projeto Profissional -->
-            <article class="project-card" data-category="profissional">
-              <div class="project-img">
-                <img
-                  src="assets/TGF.png"
-                  alt="Landing Page"
-                />
-              </div>
-              <div class="project-info">
-                <h3>TGF Serviços Elétricos</h3>
-                <p>
-                  Landing page institucional desenvolvida para apresentação de serviços de instalação e manutenção elétrica.
-                </p>
-                <div class="tech-tags">
-                  <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
-                </div>
-                <a href="https://tgfservicos.vercel.app/" class="btn-link">Visualizar Projeto</a>
-              </div>
-            </article>
-
-
-             <article class="project-card" data-category="profissional">
-              <div class="project-img">
-                <img
-                  src="assets/tgf_financas.jpg"
-                  alt="Landing Page"
-                />
-              </div>
-              <div class="project-info">
-                <h3>TGF Finanças</h3>
-                <p>
-                  Plataforma para emissão e consulta de relatórios financeiros e gestão contábil.
-                </p>
-                <div class="tech-tags">
-                  <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
-                </div>
-                <a href="https://tgfcontabil.vercel.app/" class="btn-link">Visualizar Projeto</a>
-              </div>
-            </article>
-
-            <!-- Projeto Pessoal -->
-            <article class="project-card" data-category="pessoal">
-              <div class="project-img">
-                <img src="assets/pomotime.png" alt="Weather App" />
-              </div>
-              <div class="project-info">
-                <h3>PomoTime</h3>
-                <p>Aplicação para controle de tempo e gestão de estudos utilizando a técnica Pomodoro.</p>
-                <div class="tech-tags">
-                  <span>Fetch API</span><span>JSON</span>
-                </div>
-                <a href="https://pomotimetss.vercel.app/" class="btn-link">Visualizar Projeto</a>
-              </div>
-            </article>
-
-
-            <article class="project-card" data-category="pessoal">
-              <div class="project-img">
-                <img src="assets/portifolio.webp" alt="Weather App" />
-              </div>
-              <div class="project-info">
-                <h3>Portifólio pessoal </h3>
-                <p>Website pessoal desenvolvido para apresentar meus principais projetos, habilidades e experiências na área de desenvolvimento.</p>
-                <div class="tech-tags">
-                  <span>Fetch API</span><span>JSON</span>
-                </div>
-                <a href="https://portifoliothiagodev.vercel.app/" class="btn-link">Visualizar Projeto</a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-    </main>
-          </div>
-        </div>
-      </section>
-    </main>
-
-
-    <!-- Footer -->
-    <footer>
-      <div class="container footer-content">
-        <div class="footer-logo">
-          <h3>Thiago <span class="highlight">Dev Junior</span></h3>
-          <p>Pronto para novos desafios e oportunidades de crescimento.</p>
-        </div>
-        <div class="footer-links">
-          <h4>Mapa</h4>
-          <a href="#home">Home</a>
-          <a href="#sobre">Sobre</a>
-          <a href="#projetos">Projetos</a>
-        </div>
-        <div class="footer-contact">
-          <h4>Contato</h4>
-          <div class="social-icons">
-            <a href="#"
-              ><svg
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path
-                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
-                ></path>
-                <rect x="2" y="9" width="4" height="12"></rect>
-                <circle cx="4" cy="4" r="2"></circle></svg
-            ></a>
-            <a href="#"
-              ><svg
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path
-                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
-                ></path></svg
-            ></a>
-            <a href="#"
-              ><svg
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path
-                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
-                ></path>
-                <polyline points="22,6 12,13 2,6"></polyline></svg
-            ></a>
-          </div>
-        </div>
-      </div>
-      <div class="copyright">
-        <p>&copy; 2026 Thiago Souza Santos | Todos os direitos reservados.</p>
-      </div>
-    </footer>
-
-    <!-- Modal de Contato -->
-    <div id="contactModal" class="modal">
-      <div class="modal-content">
-        <span class="close-modal">&times;</span>
-        <h2>Vamos <span class="highlight">Conversar?</span></h2>
-        <p>Escolha a melhor forma de entrar em contato comigo.</p>
-        <div class="modal-options">
-          <a href="#" class="modal-btn">
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <path
-                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
-              ></path>
-            </svg>
-            WhatsApp
-          </a>
-          <a href="#" class="modal-btn">
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <path
-                d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
-              ></path>
-              <polyline points="22,6 12,13 2,6"></polyline>
-            </svg>
-            E-mail
-          </a>
-          <a href="#" class="modal-btn">
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-            >
-              <path
-                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
-              ></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
-            </svg>
-            LinkedIn
-          </a>
-        </div>
+<main id="home">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Desenvolvedor multiplataforma que entrega sistemas e sites para clientes reais.</h1>
+      <p class="lead">Aluno de Desenvolvimento de Software Multiplataforma na Fatec Jacareí, técnico em Desenvolvimento de Sistemas pela Etec. Trabalho com React, Node.js e bancos SQL e NoSQL.</p>
+      <div class="actions">
+        <a class="btn" href="#projetos">Ver projetos</a>
+        <a class="btn ghost" href="#contato">Entrar em contato</a>
       </div>
     </div>
+  </div>
+</section>
 
-    <script src="js/script.js"></script>
-  </body>
+<section id="sobre">
+  <div class="wrap about-container">
+    <div class="about-img">
+      <img src="assets/foto_pessoal.jpg" alt="Foto de Thiago Souza Santos" width="340" height="340">
+    </div>
+    <div class="about-text">
+      <h2>Sobre mim</h2>
+      <p>Sou o Thiago, tenho mais de 2 anos de estudo em programação e comecei na Etec, onde desenvolvi o Lotus, um sistema de gestão de acervo para biblioteca. Na Fatec, passei a trabalhar em equipe com metodologias ágeis nas ABPs (Aprendizagem Baseada em Projetos).</p>
+      <p>Além da faculdade, desenvolvo sites e sistemas para clientes reais, como a TGF Serviços Elétricos e a TGF Finanças, do briefing ao deploy. Meu foco é entregar interfaces responsivas, código organizado e soluções que o usuário consiga usar sem treinamento.</p>
+      <p>Neste portfólio você encontra, em cada projeto, o que eu fiz nele, o repositório no GitHub e o link do projeto no ar.</p>
+    </div>
+  </div>
+</section>
+
+<section id="jornada">
+  <div class="wrap">
+    <h2>Minha jornada estudantil</h2>
+    <ol class="timeline">
+      <li><time>Jul 2024 – Dez 2025</time><h3>Etec</h3><p>Técnico em Desenvolvimento de Sistemas.</p></li>
+      <li><time>Fev 2026 – atual</time><h3>Fatec Jacareí</h3><p>Tecnólogo em Desenvolvimento de Software Multiplataforma (cursando o 2º semestre).</p></li>
+      <li><time>Cursos extras</time><h3>Complementares</h3><p>Git (em andamento), Cibersegurança (Cisco Networking Academy) e Tráfego Pago (Udemy e Sebrae).</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="conhecimentos">
+  <div class="wrap">
+    <h2>Conhecimentos</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Front-end</h3>
+        <ul>
+          <li><span class="icon-box"></span>HTML5</li>
+          <li><span class="icon-box"></span>CSS3</li>
+          <li><span class="icon-box"></span>JavaScript</li>
+          <li><span class="icon-box"></span>React.js</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>Back-end</h3>
+        <ul>
+          <li><span class="icon-box"></span>Node.js</li>
+          <li><span class="icon-box"></span>Python</li>
+          <li><span class="icon-box"></span>PHP</li>
+        </ul>
+      </div>
+      <div class="skill-card">
+        <h3>Bancos de dados</h3>
+        <ul>
+          <li><span class="icon-box"></span>MySQL, MariaDB e PostgreSQL</li>
+          <li><span class="icon-box"></span>MongoDB (NoSQL)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="wrap">
+    <h2>Meus projetos</h2>
+    <div class="filters" role="group" aria-label="Filtrar projetos">
+      <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-f="academicos" aria-pressed="false">Acadêmicos</button>
+      <button type="button" data-f="profissionais" aria-pressed="false">Profissionais</button>
+      <button type="button" data-f="pessoais" aria-pressed="false">Pessoais</button>
+    </div>
+
+    <div class="grid">
+
+      <!-- ABP 2DSM -->
+      <article class="card" data-cat="academicos">
+        <div class="project-preview">
+          <img src="assets/greener-logo.png" alt="GreenER - ABP 2DSM" loading="lazy">
+        </div>
+        <div class="body">
+          <h3>GreenER <span class="badge">ABP 2DSM</span></h3>
+          <p>Plataforma de GreenOps e monitoramento em tempo real que estima consumo energético e emissões de CO²e de aplicações de software. Projeto em equipe na Fatec Jacareí (2º semestre DSM).</p>
+          <p class="contrib"><b>Minha contribuição</b>Implementei a tela de histórico com gráfico de consumo, tratei da responsividade de todo o projeto unificando breakpoints para desktop e mobile, criei o footer completo para homepage, áreas autenticadas e admin, adicionei o favicon da marca, organizei a documentação e limpei arquivos desnecessários.</p>
+          <div class="tags"><span>TypeScript</span><span>CSS</span><span>PostgreSQL</span><span>Docker</span><span>Scrum</span><span>GitHub</span></div>
+          <div class="links">
+            <a href="https://github.com/greenstackfatec-tech/greener" target="_blank" rel="noopener">Repositório no GitHub</a>
+            <a href="https://greener-kufu.onrender.com/" target="_blank" rel="noopener">Ver no ar</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="academicos">
+        <img src="assets/scrum_dungeon.png" alt="Tela do jogo Scrum Dungeon" loading="lazy">
+        <div class="body">
+          <h3>Scrum Dungeon <span class="badge">ABP 1DSM</span></h3>
+          <p>Jogo educativo em formato MVP (roguelite/RPG) para ensinar os conceitos e as práticas da metodologia Scrum. Projeto em equipe na Fatec Jacareí (1º semestre DSM).</p>
+          <p class="contrib"><b>Minha contribuição</b>Desenvolvi as telas dos capítulos, fiz a reestilização final do projeto antes da entrega e tratei da responsividade completa (mobile/desktop). Também cuidei da documentação: adicionei retrospectivas das sprints 1, 2 e 3, incluí o passo a passo de cadastro de admin no readme, removi tarefas não realizadas e adicionei o vídeo da sprint 3.</p>
+          <div class="tags"><span>JavaScript</span><span>CSS</span><span>EJS</span><span>Scrum</span><span>GitHub</span></div>
+          <div class="links">
+            <a href="https://github.com/octopusCode26/scrum-dungeon" target="_blank" rel="noopener">Repositório no GitHub</a>
+            <a href="https://scrum-dungeon.onrender.com/" target="_blank" rel="noopener">Ver no ar</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="profissionais">
+        <img src="assets/TGF.png" alt="Página inicial do site da TGF Serviços Elétricos" loading="lazy">
+        <div class="body">
+          <h3>TGF Serviços Elétricos</h3>
+          <p>Landing page institucional para apresentar os serviços de instalação e manutenção elétrica. Projeto individual para cliente real.</p>
+          <p class="contrib"><b>Minha contribuição</b>Projeto solo: criei o layout responsivo, desenvolvi todo o front-end (HTML, CSS, JavaScript), implementei o menu toggle acessível, tratei da responsividade completa e publiquei na Vercel.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="links">
+            <a href="https://github.com/thiagosantos-17/tgf" target="_blank" rel="noopener">Repositório no GitHub</a>
+            <a href="https://tgfservicos.vercel.app/" target="_blank" rel="noopener">Ver no ar</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="profissionais">
+        <img src="assets/tgf_financas.jpg" alt="Tela da plataforma TGF Finanças" loading="lazy">
+        <div class="body">
+          <h3>TGF Finanças</h3>
+          <p>Plataforma para emissão e consulta de relatórios financeiros e gestão contábil. Projeto individual para cliente real.</p>
+          <p class="contrib"><b>Minha contribuição</b>Projeto solo: desenvolvi as telas de emissão e consulta de relatórios, implementei o front-end completo (HTML, CSS, JavaScript), tratei da responsividade e publiquei na Vercel.</p>
+          <div class="tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+          <div class="links">
+            <a href="https://github.com/thiagosantos-17/TGF-Contabil" target="_blank" rel="noopener">Repositório no GitHub</a>
+            <a href="https://tgfcontabil.vercel.app/" target="_blank" rel="noopener">Ver no ar</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="pessoais">
+        <img src="assets/pomotime.png" alt="Tela do aplicativo PomoTime" loading="lazy">
+        <div class="body">
+          <h3>PomoTime</h3>
+          <p>Aplicação para controle de tempo e gestão de estudos com a técnica Pomodoro. Projeto pessoal e individual.</p>
+          <p class="contrib"><b>Minha contribuição</b>Projeto solo: idealizei, desenvolvi o temporizador Pomodoro, o controle de sessões de estudo, adicionei favicon, atualizei links do footer e publiquei na Vercel.</p>
+          <div class="tags"><span>CSS</span><span>HTML</span><span>JavaScript</span></div>
+          <div class="links">
+            <a href="https://github.com/thiagosantos-17/PomoTime" target="_blank" rel="noopener">Repositório no GitHub</a>
+            <a href="https://pomotimetss.vercel.app/" target="_blank" rel="noopener">Ver no ar</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="pessoais">
+        <img src="assets/portifolio.webp" alt="Captura do meu portfólio pessoal" loading="lazy">
+        <div class="body">
+          <h3>Portfólio pessoal <span class="badge" style="background:#f59e0b;">Em desenvolvimento</span></h3>
+          <p>Site pessoal para apresentar meus projetos, habilidades e experiências. <b>Projeto ainda não finalizado — faltam ajustes de responsividade, melhorias no contato e refinamentos visuais.</b></p>
+          <p class="contrib"><b>Minha contribuição</b>Projeto individual: estruturei o layout, desenvolvi as áreas de projetos e conhecimentos, implementei modal de contato, tratei responsividade desktop/notebook e publiquei na Vercel. Base para este portfólio da Fatec.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="links">
+            <a href="https://github.com/thiagosantos-17/Portfolio" target="_blank" rel="noopener">Repositório no GitHub</a>
+            <a href="https://portifoliothiagodev.vercel.app/" target="_blank" rel="noopener">Ver no ar</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <h2>Contato</h2>
+    <p>Quer conversar sobre estágio, projetos ou oportunidades? Estou disponível por aqui:</p>
+    <div class="contact-cards">
+      <a class="contact-card" href="https://github.com/thiagosantos-17" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        <span>GitHub</span>
+        <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+      </a>
+      <a class="contact-card" href="https://www.linkedin.com/in/thiago-s-7579913b3/" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        <span>LinkedIn</span>
+        <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="#home">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a>
+    </div>
+    <div>
+      <a href="https://github.com/thiagosantos-17" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/thiago-s-7579913b3/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div>© 2026 Thiago Souza Santos</div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
 </html>

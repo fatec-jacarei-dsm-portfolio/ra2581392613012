@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    
+
     // ==========================================
     // 1. MENU DROPDOWN (HAMBÚRGUER)
     // ==========================================
@@ -31,38 +31,38 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================
-    // 2. FILTRO DE PROJETOS
+    // 2. FILTRO DE PROJETOS (compatível com .filters button + .card[data-cat])
     // ==========================================
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
+    const filterBtns = document.querySelectorAll('.filters button');
+    const projectCards = document.querySelectorAll('.card[data-cat]');
 
     filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
-            filterBtns.forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
+            filterBtns.forEach(b => b.setAttribute('aria-pressed', 'false'));
+            btn.setAttribute('aria-pressed', 'true');
 
-            const filterValue = btn.getAttribute('data-filter');
+            const filterValue = btn.getAttribute('data-f');
 
             projectCards.forEach(card => {
-                const category = card.getAttribute('data-category');
-                
-                if (filterValue === 'all' || category === filterValue) {
-                    card.classList.remove('hidden');
-                    setTimeout(() => {
-                        card.style.opacity = '1';
-                        card.style.transform = 'translateY(0)';
-                    }, 50);
+                const category = card.getAttribute('data-cat');
+
+                if (filterValue === 'todos' || category === filterValue) {
+                    card.hidden = false;
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
                 } else {
-                    card.classList.add('hidden');
                     card.style.opacity = '0';
                     card.style.transform = 'translateY(10px)';
+                    setTimeout(() => {
+                        card.hidden = true;
+                    }, 300);
                 }
             });
         });
     });
 
     // ==========================================
-    // 3. MODAL DE CONTATO
+    // 3. MODAL DE CONTATO (mantido para compatibilidade)
     // ==========================================
     const modal = document.getElementById('contactModal');
     const openModalBtns = document.querySelectorAll('.open-modal, .btn-contato-nav');
@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
         anchor.addEventListener('click', function (e) {
             const targetId = this.getAttribute('href');
             if (targetId === '#') return;
-            
+
             const targetElement = document.querySelector(targetId);
             if (targetElement) {
                 e.preventDefault();
